@@ -1,0 +1,26 @@
+{
+  "name": "astravue",
+  "version": "1.0.4",
+  "description": "Connect to Astravue project management. Manage spaces, projects, tasks, subtasks, checklists, comments, time tracking, and team collaboration through natural language.",
+  "author": {
+    "name": "Astravue",
+    "email": "support@astravue.com",
+    "url": "https://astravue.com"
+  },
+  "homepage": "https://astravue.com/mcp-server/",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.astravue.com/docs/mcp-get-started",
+  "privacyPolicyUrl": "https://astravue.com/privacy-policy/",
+  "termsOfServiceUrl": "https://astravue.com/terms-and-conditions/",
+  "supportUrl": "https://help.astravue.com/portal/en/kb",
+  "repository": "https://github.com/AstravueOrg/astravue-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": ["project-management", "tasks", "time-tracking", "mcp", "collaboration", "teams"],
+  "mcpServers": {
+    "astravue": {
+      "type": "http",
+      "url": "https://api.astravue.com/mcp"
+    }
+  },
+  "skills": "./skills/"
+}
